@@ -42,9 +42,7 @@ Six comprehensive project offerings tailored to the IITM B.Sc. program. Each pac
 | 02 | **MAD-2** | Modern Application Development — 2 | Flask-RESTful + Vue.js | ₹5,000 |
 | 03 | **BDM** | Business Data Management | Data Analysis + Reporting | ₹5,000 |
 | 04 | **MLP** | Machine Learning Practice | Scikit-Learn + Streamlit | ₹5,000 |
-| 05 | **Deep Learning** | Deep Learning Project | TensorFlow / PyTorch | ₹5,000 |
-| 06 | **GenAI** | Generative AI Project | LangChain / OpenAI | ₹5,000 |
-
+| 05 | **Coming Soon** | | | |
 ### MAD-1 — Modern Application Development 1
 Build a full-stack web application using Flask, SQLite, and Bootstrap. Role-based access, REST-like routes, and clean MVC architecture.
 - Flask App Architecture & Routing
@@ -77,21 +75,7 @@ End-to-end ML pipeline — EDA, feature engineering, model selection, hyperparam
 - Flask/Streamlit Deployment
 - Viva L1 + L2 Prep
 
-### Deep Learning Project
-Advanced neural network architectures — CNNs, RNNs, Transformers — with real dataset training and evaluation reports.
-- Model Architecture Design
-- Dataset Preprocessing
-- Training & Evaluation
-- TensorBoard / Visualisation
-- Viva L1 + L2 Prep
-
-### Generative AI Project
-LLM-powered applications using LangChain, OpenAI APIs, RAG pipelines, and prompt engineering workflows.
-- LLM Integration & Prompting
-- RAG Pipeline Setup
-- LangChain Orchestration
-- Deployment & Demo
-- Viva L1 + L2 Prep
+### Coming Soon
 
 ---
 
@@ -125,7 +109,7 @@ LLM-powered applications using LangChain, OpenAI APIs, RAG pipelines, and prompt
 - 💳 PhonePe
 - 🏦 Bank Transfer
 - ⚡ Paytm
-- UPI ID: `codeguru@upi`
+- UPI ID: `dummy@upi`
 
 > Book Now — Pay After Scoping Call
 
@@ -160,7 +144,7 @@ Yes! If 3 or more students from the same batch book together, each gets a ₹500
 
 | Channel | Details |
 |---------|---------|
-| WhatsApp | [+91 XXXXX XXXXX](https://wa.me/91XXXXXXXXXX) |
+| WhatsApp | [+91 7388587293](https://wa.me/917388587293) |
 | Email | [hello@codeguru.in](mailto:hello@codeguru.in) |
 | Response Time | Within 2 hours (9 AM – 11 PM IST) |
 | UPI | codeguru@upi |
